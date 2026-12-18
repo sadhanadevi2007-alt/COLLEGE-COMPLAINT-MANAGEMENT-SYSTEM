@@ -1,0 +1,282 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f3efff;
+  color: #30264a;
+}
+
+/* LOGIN PAGE */
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.form-box {
+  background: #ffffff;
+  width: 100%;
+  max-width: 700px;
+  margin: 25px auto;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(70, 45, 120, 0.10);
+}
+
+.form-box h1,
+.form-box h2 {
+  text-align: center;
+  color: #6847b5;
+  margin-bottom: 20px;
+}
+
+.form-box > p {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #777;
+}
+
+/* INPUTS */
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 14px 0;
+  border: 1px solid #d8ccef;
+  border-radius: 9px;
+  background: #fff;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #6847b5;
+  box-shadow: 0 0 5px rgba(104, 71, 181, 0.2);
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* BUTTONS */
+
+button {
+  background: #6847b5;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  margin: 6px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #493080;
+  transform: translateY(-2px);
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+  min-height: 100vh;
+  max-width: 1300px;
+  margin: auto;
+  padding: 30px;
+  text-align: center;
+}
+
+/* HEADER */
+
+.dashboard header {
+  background: linear-gradient(135deg, #7652c5, #50318e);
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 90px;
+}
+
+.dashboard header h1 {
+  font-size: 27px;
+  text-align: center;
+}
+
+.dashboard header button {
+  position: absolute;
+  right: 18px;
+  background: white;
+  color: #6847b5;
+}
+
+/* WELCOME */
+
+.dashboard > h2 {
+  text-align: center;
+  margin: 30px 0 12px;
+  color: #493080;
+}
+
+.dashboard > p {
+  text-align: center;
+  margin: 12px 0;
+}
+
+/* NAVIGATION */
+
+.dashboard nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px auto;
+}
+
+/* COUNT CARDS */
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+.stat-card {
+  background: white;
+  padding: 30px 15px;
+  border-radius: 15px;
+  border-bottom: 5px solid #7652c5;
+  box-shadow: 0 5px 20px rgba(70, 45, 120, 0.08);
+  transition: 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card h3 {
+  color: #777;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.stat-card h1 {
+  color: #6847b5;
+  font-size: 35px;
+}
+
+/* COMPLAINT FORM */
+
+.dashboard .form-box {
+  max-width: 750px;
+  margin: 30px auto;
+  text-align: left;
+}
+
+.dashboard .form-box h2 {
+  text-align: center;
+}
+
+/* COMPLAINT CARDS */
+
+.complaint-card {
+  background: #faf8ff;
+  border: 1px solid #e8e0f7;
+  border-left: 5px solid #7652c5;
+  padding: 22px;
+  margin: 20px 0;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(70, 45, 120, 0.05);
+}
+
+.complaint-card h3 {
+  color: #6847b5;
+  margin-bottom: 15px;
+}
+
+.complaint-card p {
+  margin: 10px 0;
+  text-align: left;
+  line-height: 1.5;
+}
+
+.complaint-card label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.complaint-card small {
+  display: block;
+  margin-top: 12px;
+  color: #777;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+  .stats-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .dashboard {
+    padding: 12px;
+  }
+
+  .dashboard header {
+    padding: 20px 10px;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .dashboard header h1 {
+    font-size: 21px;
+  }
+
+  .dashboard header button {
+    position: static;
+  }
+
+  .stats-container {
+    grid-template-columns: 1fr;
+  }
+
+  .form-box {
+    padding: 20px;
+  }
+
+  .dashboard nav {
+    gap: 5px;
+  }
+}
